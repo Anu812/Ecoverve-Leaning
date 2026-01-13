@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoVerve Learning Platform | Modern Engineering Education</title>
+    <meta name="description" content="A modern, interactive engineering learning platform with themed UI and comprehensive educational content.">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="EcoVerve Learning Platform">
+    <meta property="og:description" content="Modern, interactive engineering education with cosmic theme and 3D effects">
+    <meta property="og:image" content="https://ecoverve-learning.com/img/og-image.jpg">
+    <meta property="og:url" content="https://ecoverve-learning.com">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Prism.js for code highlighting -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/three-scene.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        "name": "EcoVerve Learning Platform",
+        "description": "Modern, interactive engineering education platform",
+        "url": "https://ecoverve-learning.com",
+        "logo": "https://ecoverve-learning.com/img/logo.svg",
+        "sameAs": [
+            "https://twitter.com/ecoverve",
+            "https://github.com/ecoverve"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="main-header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="index.html">
+                        <i class="fas fa-rocket"></i>
+                        <span>EcoVerve</span>
+                    </a>
+                </div>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="computer-engineering/"><i class="fas fa-laptop-code"></i> Computer Science</a></li>
+                    <li><a href="electrical/"><i class="fas fa-bolt"></i> Electrical</a></li>
+                    <li><a href="mechanical/"><i class="fas fa-cogs"></i> Mechanical</a></li>
+                    <li><a href="civil-engineering/"><i class="fas fa-hard-hat"></i> Civil</a></li>
+                    <li><a href="electronics/"><i class="fas fa-microchip"></i> Electronics</a></li>
+                    <li><a href="social-chat/"><i class="fas fa-users"></i> Community</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <button class="btn-login"><i class="fas fa-user"></i> Login</button>
+                    <button class="btn-signup">Sign Up Free</button>
+                    <button class="mobile-menu-btn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section with 3D Scene -->
+    <section class="hero-section">
+        <div id="three-scene"></div>
+        <div class="hero-content">
+            <div class="container">
+                <h1 class="hero-title">Welcome to <span class="gradient-text">EcoVerve Learning</span></h1>
+                <p class="hero-subtitle">A cosmic journey through engineering education</p>
+                <p class="hero-description">
+                    Master engineering concepts with interactive tutorials, real-time code playgrounds, 
+                    and collaborative learning in a space-inspired environment.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#learning-paths" class="btn-primary">Start Learning <i class="fas fa-arrow-right"></i></a>
+                    <a href="#features" class="btn-secondary">Explore Features <i class="fas fa-compass"></i></a>
+                </div>
+                
+                <!-- Quick Stats -->
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Tutorials</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Projects</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">10k+</div>
+                        <div class="stat-label">Learners</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Support</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Engineering Fields Section -->
+    <section id="engineering-fields" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Explore <span class="gradient-text">Engineering Fields</span></h2>
+                <p class="section-subtitle">Choose your specialization and begin your cosmic learning journey</p>
+            </div>
+            
+            <div class="fields-grid">
+                <!-- Computer Science -->
+                <div class="field-card" data-field="cs">
+                    <div class="field-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Computer Science</h3>
+                    <p>Master programming, algorithms, AI, and software development with interactive coding exercises.</p>
+                    <div class="field-topics">
+                        <span class="topic-tag">Python</span>
+                        <span class="topic-tag">JavaScript</span>
+                        <span class="topic-tag">Machine Learning</span>
+                        <span class="topic-tag">Web Dev</span>
+                    </div>
+                    <a href="computer-engineering/" class="field-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Electrical Engineering -->
+                <div class="field-card" data-field="electrical">
+                    <div class="field-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Electrical Engineering</h3>
+                    <p>Learn circuits, power systems, electronics, and control systems with virtual labs.</p>
+                    <div class="field-topics">
+                        <span class="topic-tag">Circuits</span>
+                        <span class="topic-tag">Power Systems</span>
+                        <span class="topic-tag">Signal Processing</span>
+                        <span class="topic-tag">Control Systems</span>
+                    </div>
+                    <a href="electrical/" class="field-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Mechanical Engineering -->
+                <div class="field-card" data-field="mechanical">
+                    <div class="field-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Mechanical Engineering</h3>
+                    <p>Study mechanics, thermodynamics, robotics, and CAD with interactive 3D models.</p>
+                    <div class="field-topics">
+                        <span class="topic-tag">Thermodynamics</span>
+                        <span class="topic-tag">Robotics</span>
+                        <span class="topic-tag">CAD/CAM</span>
+                        <span class="topic-tag">Fluid Mechanics</span>
+                    </div>
+                    <a href="mechanical/" class="field-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Civil Engineering -->
+                <div class="field-card" data-field="civil">
+                    <div class="field-icon">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <h3>Civil Engineering</h3>
+                    <p>Master structural design, construction, surveying, and environmental engineering.</p>
+                    <div class="field-topics">
+                        <span class="topic-tag">Structural Design</span>
+                        <span class="topic-tag">Construction</span>
+                        <span class="topic-tag">Surveying</span>
+                        <span class="topic-tag">Environmental</span>
+                    </div>
+                    <a href="civil-engineering/" class="field-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Electronics -->
+                <div class="field-card" data-field="electronics">
+                    <div class="field-icon">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>Electronics</h3>
+                    <p>Learn digital circuits, microcontrollers, embedded systems, and IoT development.</p>
+                    <div class="field-topics">
+                        <span class="topic-tag">Digital Circuits</span>
+                        <span class="topic-tag">Microcontrollers</span>
+                        <span class="topic-tag">Embedded Systems</span>
+                        <span class="topic-tag">IoT</span>
+                    </div>
+                    <a href="electronics/" class="field-link">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Code Playground -->
+    <section id="code-playground" class="section-padding bg-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2>Interactive <span class="gradient-text">Code Playground</span></h2>
+                <p class="section-subtitle">Write, test, and run code in real-time across multiple languages</p>
+            </div>
+            
+            <div class="playground-container">
+                <div class="playground-header">
+                    <div class="language-selector">
+                        <select id="language-select">
+                            <option value="html">HTML/CSS/JS</option>
+                            <option value="python">Python</option>
+                            <option value="javascript">JavaScript</option>
+                            <option value="cpp">C++</option>
+                            <option value="java">Java</option>
+                        </select>
+                    </div>
+                    <div class="playground-actions">
+                        <button id="run-code" class="btn-run"><i class="fas fa-play"></i> Run Code</button>
+                        <button id="reset-code" class="btn-reset"><i class="fas fa-redo"></i> Reset</button>
+                    </div>
+                </div>
+                
+                <div class="playground-editor">
+                    <div class="editor-section">
+                        <div class="editor-header">
+                            <i class="fas fa-code"></i> Code Editor
+                        </div>
+                        <textarea id="code-input" class="code-editor" placeholder="// Write your code here...">
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            animation: fadeIn 2s;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <h1>Hello, EcoVerve Learner!</h1>
+    <p>Welcome to the interactive code playground.</p>
+    <button onclick="showMessage()">Click Me</button>
+    
+    <script>
+        function showMessage() {
+            alert('🚀 Welcome to EcoVerve Learning!');
+        }
+    </script>
+</body>
+</html></textarea>
+                    </div>
+                    
+                    <div class="preview-section">
+                        <div class="editor-header">
+                            <i class="fas fa-eye"></i> Live Preview
+                        </div>
+                        <iframe id="code-output" class="code-preview"></iframe>
+                    </div>
+                </div>
+                
+                <div class="playground-samples">
+                    <h4>Try These Examples:</h4>
+                    <div class="sample-buttons">
+                        <button class="sample-btn" data-sample="html">HTML/CSS Demo</button>
+                        <button class="sample-btn" data-sample="js">JavaScript Animation</button>
+                        <button class="sample-btn" data-sample="python">Python Hello World</button>
+                        <button class="sample-btn" data-sample="canvas">Canvas Drawing</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Paths -->
+    <section id="learning-paths" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Structured <span class="gradient-text">Learning Paths</span></h2>
+                <p class="section-subtitle">Follow curated learning paths from beginner to advanced levels</p>
+            </div>
+            
+            <div class="paths-container">
+                <!-- Beginner Path -->
+                <div class="path-card">
+                    <div class="path-level beginner">Beginner</div>
+                    <h3>Web Development Fundamentals</h3>
+                    <div class="path-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 30%"></div>
+                        </div>
+                        <span class="progress-text">30% Complete</span>
+                    </div>
+                    <ul class="path-modules">
+                        <li><i class="fas fa-check-circle completed"></i> HTML Basics</li>
+                        <li><i class="fas fa-check-circle completed"></i> CSS Styling</li>
+                        <li><i class="fas fa-circle current"></i> JavaScript Fundamentals</li>
+                        <li><i class="fas fa-circle"></i> Responsive Design</li>
+                        <li><i class="fas fa-circle"></i> Git & Version Control</li>
+                    </ul>
+                    <button class="btn-continue">Continue Learning</button>
+                </div>
+                
+                <!-- Intermediate Path -->
+                <div class="path-card">
+                    <div class="path-level intermediate">Intermediate</div>
+                    <h3>Python for Data Science</h3>
+                    <div class="path-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 60%"></div>
+                        </div>
+                        <span class="progress-text">60% Complete</span>
+                    </div>
+                    <ul class="path-modules">
+                        <li><i class="fas fa-check-circle completed"></i> Python Basics</li>
+                        <li><i class="fas fa-check-circle completed"></i> NumPy & Pandas</li>
+                        <li><i class="fas fa-check-circle completed"></i> Data Visualization</li>
+                        <li><i class="fas fa-circle current"></i> Machine Learning Intro</li>
+                        <li><i class="fas fa-circle"></i> Data Projects</li>
+                    </ul>
+                    <button class="btn-continue">Continue Learning</button>
+                </div>
+                
+                <!-- Advanced Path -->
+                <div class="path-card">
+                    <div class="path-level advanced">Advanced</div>
+                    <h3>Full Stack Development</h3>
+                    <div class="path-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 15%"></div>
+                        </div>
+                        <span class="progress-text">15% Complete</span>
+                    </div>
+                    <ul class="path-modules">
+                        <li><i class="fas fa-check-circle completed"></i> Advanced JavaScript</li>
+                        <li><i class="fas fa-circle current"></i> React Framework</li>
+                        <li><i class="fas fa-circle"></i> Node.js Backend</li>
+                        <li><i class="fas fa-circle"></i> Database Design</li>
+                        <li><i class="fas fa-circle"></i> Deployment</li>
+                    </ul>
+                    <button class="btn-continue">Continue Learning</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section-padding bg-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2>Platform <span class="gradient-text">Features</span></h2>
+                <p class="section-subtitle">Everything you need for modern engineering education</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Interactive Learning</h3>
+                    <p>Code playgrounds, tutorials, and hands-on exercises with instant feedback.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Social Learning</h3>
+                    <p>Collaborate with peers, share projects, and learn together in communities.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Progress Tracking</h3>
+                    <p>Monitor your learning journey with detailed analytics and achievement badges.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Responsive Design</h3>
+                    <p>Access your learning materials on any device, anywhere, anytime.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3>3D Visualizations</h3>
+                    <p>Explore complex engineering concepts with interactive 3D models.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Certifications</h3>
+                    <p>Earn recognized certificates upon completion of learning paths.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section class="community-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Join Our <span class="gradient-text">Learning Community</span></h2>
+                <p class="section-subtitle">Connect, collaborate, and grow with fellow engineers</p>
+            </div>
+            
+            <div class="community-content">
+                <div class="community-stats">
+                    <div class="community-stat">
+                        <div class="stat-icon"><i class="fas fa-comments"></i></div>
+                        <div class="stat-content">
+                            <h3>Active Discussions</h3>
+                            <p>Join 10,000+ discussions on engineering topics</p>
+                        </div>
+                    </div>
+                    
+                    <div class="community-stat">
+                        <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+                        <div class="stat-content">
+                            <h3>Collaborative Projects</h3>
+                            <p>Work on 500+ open source engineering projects</p>
+                        </div>
+                    </div>
+                    
+                    <div class="community-stat">
+                        <div class="stat-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                        <div class="stat-content">
+                            <h3>Expert Mentors</h3>
+                            <p>Get guidance from industry professionals</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="community-cta">
+                    <h3>Ready to connect with fellow learners?</h3>
+                    <p>Join our vibrant community and accelerate your learning journey.</p>
+                    <a href="social-chat/" class="btn-community">
+                        <i class="fas fa-users"></i> Enter Community
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-rocket"></i>
+                        <span>EcoVerve</span>
+                    </div>
+                    <p class="footer-description">
+                        A modern, interactive engineering learning platform with cosmic-themed UI 
+                        and comprehensive educational content.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Pricing</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Engineering Fields</h4>
+                    <ul class="footer-links">
+                        <li><a href="computer-engineering/">Computer Science</a></li>
+                        <li><a href="electrical/">Electrical Engineering</a></li>
+                        <li><a href="mechanical/">Mechanical Engineering</a></li>
+                        <li><a href="civil-engineering/">Civil Engineering</a></li>
+                        <li><a href="electronics/">Electronics</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Tutorials</a></li>
+                        <li><a href="#">Code Examples</a></li>
+                        <li><a href="#">Community Forum</a></li>
+                        <li><a href="#">Help Center</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    &copy; 2023 EcoVerve Learning Platform. All rights reserved.
+                </div>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript Files -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="js/three-scene.js"></script>
+    <script src="js/gsap-animations.js"></script>
+    <script src="js/code-playground.js"></script>
+    <script src="js/progress-tracker.js"></script>
+    <script src="js/main.js"></script>
+    
+    <!-- Google Analytics (Optional) -->
+    <script>
+        // Google Analytics code would go here
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+</body>
+</html>
